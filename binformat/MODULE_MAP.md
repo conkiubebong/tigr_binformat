@@ -1,8 +1,8 @@
-﻿# Module map
+# Module map
 
 ## Capabilities
 
-Install `tigr-binformat` with `daomai install tigr-binformat` and import `tigr_binformat`. No dependencies since v0.2.0. Verified on Windows x64 and Linux x64. See the [README example](README.md#example).
+Install `tigr-binformat` with `daomai install tigr-binformat` and import `tigr_binformat` (or `binformat`, the main import, not in release v0.2.1 or earlier). No dependencies since v0.2.0. Verified on Windows x64 and Linux x64. See the [documentation](docs/README.md).
 
 | Task | Public API | Source |
 | --- | --- | --- |
@@ -16,6 +16,8 @@ Install `tigr-binformat` with `daomai install tigr-binformat` and import `tigr_b
 
 ## Source ownership
 
+- `binformat/__init__.tg`: main import, re-exports `tigr_binformat`
+- `binformat/docs/`: user documentation
 - `tigr_binformat/__init__.tg`: public re-exports
 - `tigr_binformat/_bits.tg`: byte, integer, float, UTF-8, hexadecimal primitives
 - `tigr_binformat/_value.tg`: `Value` tree and notation
