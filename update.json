@@ -1,7 +1,7 @@
 {
   "name": "tigr_binformat",
   "description": "Byte-order integers, IEEE 754 conversions, UTF-8, hexadecimal and a shared value tree for binary wire formats.",
-  "latest": "v0.2.1",
+  "latest": "v0.3.0",
   "versions": {
     "v0.1.5": {
       "url": "https://github.com/conkiubebong/tigr-binformat/releases/download/v0.1.5/tigr-binformat-v0.1.5.zip",
@@ -22,6 +22,12 @@
       "sha256": "3ca8d448d6d954b466230010a846dfccf31adb2dac750da021762a3d1a3c3155",
       "date": "2026-12-12",
       "dependencies": {}
+    },
+    "v0.3.0": {
+      "url": "https://github.com/conkiubebong/tigr_binformat/releases/download/v0.3.0/tigr_binformat-v0.3.0.zip",
+      "sha256": "d6e2af41a329de957d2b657901ff6d938b8b4f8ac491bcafb739d18ae0fcdfd7",
+      "date": "2026-12-15",
+      "dependencies": {}
     }
   },
   "imports": [
@@ -29,7 +35,6 @@
     "tigr_binformat"
   ],
   "verified_targets": [
-    "windows-x64",
-    "linux-x64"
+    "windows-x64"
   ]
 }
