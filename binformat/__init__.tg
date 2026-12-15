@@ -1,4 +1,4 @@
-"""Main import of tigr-binformat: the public API of `tigr_binformat` under the module's own name."""
+"""Main import of tigr_binformat: the public API of `tigr_binformat` under the module's own name."""
 
 from tigr_binformat import put_u8, put_u16_be, put_u16_le, put_u32_be, put_u32_le, put_u64_be, put_u64_le
 from tigr_binformat import get_u8, get_u16_be, get_u16_le, get_u32_be, get_u32_le, get_u64_be, get_u64_le

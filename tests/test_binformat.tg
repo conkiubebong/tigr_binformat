@@ -1,4 +1,4 @@
-# Known-answer tests for tigr-binformat. Run from the repository root:
+# Known-answer tests for tigr_binformat. Run from the repository root:
 #   daomai run --path . tests/test_binformat.tg
 import sys
 import tigr_binformat as bf
@@ -156,7 +156,7 @@ t.check("map_get_str absent", bf.map_get_str(m, "zz").kind == bf.K_NIL)
 t.check("NaN equals itself by bits", bf.value_eq(bf.v_f64_bits(9221120237041090561), bf.v_f64_bits(9221120237041090561)))
 t.check("-0.0 differs from 0.0", not bf.value_eq(bf.v_f64_bits(0), bf.v_f64_bits(-9223372036854775807 - 1)))
 
-# --- legacy hexadecimal-string helpers (tigr-binformat 0.1.x behaviour) -------------------
+# --- legacy hexadecimal-string helpers (tigr_binformat 0.1.x behaviour) -------------------
 t.eq_str("legacy varint 150", encode_tag(1, WIRE_VARINT) + encode_varint(150), "089601")
 t.eq_str("legacy string", encode_tag(2, WIRE_LENGTH_DELIMITED) + encode_varint(7) + str_to_hex("testing"), "120774657374696e67")
 t.eq_str("legacy negative int32", encode_tag(1, WIRE_VARINT) + encode_varint_i32_wire(-1), "08ffffffffffffffffff01")
@@ -169,6 +169,6 @@ t.check("legacy truncated", not person_wire_is_well_formed(e[0:6]))
 t.eq_str("legacy hex_to_str", hex_to_str(str_to_hex("h" + chr(233) + chr(128512))), "h" + chr(233) + chr(128512))
 t.eq_int("legacy hex_byte_len", hex_byte_len("0a03"), 2)
 
-print("tigr-binformat: passed=" + str(t.passed) + " failed=" + str(t.failed))
+print("tigr_binformat: passed=" + str(t.passed) + " failed=" + str(t.failed))
 if t.failed != 0:
     sys.exit(1)

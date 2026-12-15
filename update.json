@@ -1,6 +1,10 @@
 {
   "name": "tigr_binformat",
   "description": "Byte-order integers, IEEE 754 conversions, UTF-8, hexadecimal and a shared value tree for binary wire formats.",
+  "summary": "Byte-order integers, IEEE 754 conversions, UTF-8, hex and a shared value tree used by binary wire formats such as CBOR.",
+  "domain": "data-formats",
+  "use_when": "Read or write big/little-endian ints, floats and hex over byte lists, or build values for tigr_cbor.",
+  "keywords": ["endian", "big-endian", "little-endian", "ieee 754", "hex", "utf-8", "value tree", "binary format"],
   "latest": "v0.3.0",
   "versions": {
     "v0.1.5": {

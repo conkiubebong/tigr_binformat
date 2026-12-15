@@ -1,9 +1,9 @@
 ﻿"""Legacy hexadecimal-string protobuf helpers and the bundled `Person` message.
 
-Kept for compatibility with tigr-binformat 0.1.x: wire bytes are lowercase
-hexadecimal `str`. New code should use `tigr-protobuf` (byte lists, full wire
+Kept for compatibility with tigr_binformat 0.1.x: wire bytes are lowercase
+hexadecimal `str`. New code should use `tigr_protobuf` (byte lists, full wire
 format) and the byte primitives of this package. The five hexadecimal and UTF-8
-helpers below used to come from `tigr-bytesutil`; they are defined here now so
+helpers below used to come from `tigr_bytesutil`; they are defined here now so
 the package has no dependencies.
 """
 
@@ -199,7 +199,7 @@ def encode_string_field(field_number: int, value: str) -> str:
 
 # ---------------------------------------------------------------------------
 # Person message: name (str, tag 1), id (int32, tag 2), email (str, tag 3).
-# Mirrors the Rust `tigr-binformat` crate's `Person` (src/messages.rs).
+# Mirrors the Rust `tigr_binformat` crate's `Person` (src/messages.rs).
 # ---------------------------------------------------------------------------
 
 class Person:

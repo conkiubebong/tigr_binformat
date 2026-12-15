@@ -1,4 +1,4 @@
-﻿"""tigr-binformat: byte primitives, a shared dynamic value tree and legacy hex-string protobuf helpers."""
+﻿"""tigr_binformat: byte primitives, a shared dynamic value tree and legacy hex-string protobuf helpers."""
 
 from ._bits import put_u8, put_u16_be, put_u16_le, put_u32_be, put_u32_le, put_u64_be, put_u64_le
 from ._bits import get_u8, get_u16_be, get_u16_le, get_u32_be, get_u32_le, get_u64_be, get_u64_le
