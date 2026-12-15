@@ -4,8 +4,17 @@
   "summary": "Byte-order integers, IEEE 754 conversions, UTF-8, hex and a shared value tree used by binary wire formats such as CBOR.",
   "domain": "data-formats",
   "use_when": "Read or write big/little-endian ints, floats and hex over byte lists, or build values for tigr_cbor.",
-  "keywords": ["endian", "big-endian", "little-endian", "ieee 754", "hex", "utf-8", "value tree", "binary format"],
-  "latest": "v0.3.0",
+  "keywords": [
+    "endian",
+    "big-endian",
+    "little-endian",
+    "ieee 754",
+    "hex",
+    "utf-8",
+    "value tree",
+    "binary format"
+  ],
+  "latest": "v0.3.1",
   "versions": {
     "v0.1.5": {
       "url": "https://github.com/conkiubebong/tigr-binformat/releases/download/v0.1.5/tigr-binformat-v0.1.5.zip",
@@ -30,6 +39,12 @@
     "v0.3.0": {
       "url": "https://github.com/conkiubebong/tigr_binformat/releases/download/v0.3.0/tigr_binformat-v0.3.0.zip",
       "sha256": "d6e2af41a329de957d2b657901ff6d938b8b4f8ac491bcafb739d18ae0fcdfd7",
+      "date": "2026-12-15",
+      "dependencies": {}
+    },
+    "v0.3.1": {
+      "url": "https://github.com/conkiubebong/tigr_binformat/releases/download/v0.3.1/tigr_binformat-v0.3.1.zip",
+      "sha256": "d2cb8c3e919b4bc82a46af685f37653dedfed12cdcf5ff425892bf158beea826",
       "date": "2026-12-15",
       "dependencies": {}
     }
