@@ -2,7 +2,7 @@
 
 ## Capabilities
 
-Install `tigr-binformat` with `daomai install tigr-binformat` and import `tigr_binformat` (or `binformat`, the main import, not in release v0.2.1 or earlier). No dependencies since v0.2.0. Verified on Windows x64 and Linux x64. See the [documentation](docs/README.md).
+Install `tigr_binformat` with `daomai install tigr_binformat` and import `tigr_binformat` (or `binformat`, the main import, not in release v0.2.1 or earlier). No dependencies since v0.2.0. Verified on Windows x64 and Linux x64. See the [documentation](docs/README.md).
 
 | Task | Public API | Source |
 | --- | --- | --- |
@@ -21,13 +21,13 @@ Install `tigr-binformat` with `daomai install tigr-binformat` and import `tigr_b
 - `tigr_binformat/__init__.tg`: public re-exports
 - `tigr_binformat/_bits.tg`: byte, integer, float, UTF-8, hexadecimal primitives
 - `tigr_binformat/_value.tg`: `Value` tree and notation
-- `tigr_binformat/_legacy.tg`: 0.1 helpers (the hexadecimal and UTF-8 functions formerly imported from `tigr-bytesutil` are defined here)
+- `tigr_binformat/_legacy.tg`: 0.1 helpers (the hexadecimal and UTF-8 functions formerly imported from `tigr_bytesutil` are defined here)
 - `tests/test_binformat.tg`: known-answer tests
 
 ## Dependencies
 
-None. Version 0.1.x depended on `tigr-bytesutil` (`hexcodec`, `strbytes`); those five helper functions are now local to `_legacy.tg` and keep their names and behavior.
+None. Version 0.1.x depended on `tigr_bytesutil` (`hexcodec`, `strbytes`); those five helper functions are now local to `_legacy.tg` and keep their names and behavior.
 
 ## Consumers
 
-`tigr-protobuf` (v0.2.0), `tigr-msgpack`, `tigr-cbor` import `tigr_binformat`. `DaoMaiViewPhone-Tigr/tools/module-catalog.toml` lists the distribution in its `library-smoke` set; nothing imports it.
+`tigr_protobuf` (v0.2.0), `tigr_msgpack`, `tigr_cbor` import `tigr_binformat`. `DaoMaiViewPhone-Tigr/tools/module-catalog.toml` lists the distribution in its `library-smoke` set; nothing imports it.

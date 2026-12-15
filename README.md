@@ -1,11 +1,11 @@
-# tigr-binformat
+# tigr_binformat
 
 Byte-level building blocks for binary formats in Tigr, over byte lists (`list[int]`, each element 0 to 255): integers with explicit byte order, 64-bit patterns, IEEE 754 half/single/double conversions, strict UTF-8, hexadecimal text, and a dynamic value tree (`Value`) for MessagePack and CBOR codecs. No dependencies. Verified on Windows x64 and Linux x64.
 
 ## Install
 
 ```
-daomai install tigr-binformat
+daomai install tigr_binformat
 ```
 
 ## Quick start

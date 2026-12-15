@@ -1,4 +1,4 @@
-# tigr-binformat documentation
+# tigr_binformat documentation
 
 - [Integers](integers.md): byte order, signed and unsigned values, 64-bit patterns
 - [Floats](floats.md): IEEE 754 binary16, binary32 and binary64 bits
@@ -18,7 +18,7 @@
 
 ## Platforms
 
-Verified on Windows x64 and Linux x64. The module has no dependencies (0.1.x needed `tigr-bytesutil`).
+Verified on Windows x64 and Linux x64. The module has no dependencies (0.1.x needed `tigr_bytesutil`).
 
 ## Testing
 

@@ -1,5 +1,5 @@
 {
-  "name": "tigr-binformat",
+  "name": "tigr_binformat",
   "description": "Byte-order integers, IEEE 754 conversions, UTF-8, hexadecimal and a shared value tree for binary wire formats.",
   "latest": "v0.2.1",
   "versions": {
@@ -25,6 +25,7 @@
     }
   },
   "imports": [
+    "binformat",
     "tigr_binformat"
   ],
   "verified_targets": [

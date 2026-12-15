@@ -1,6 +1,6 @@
 # Legacy helpers
 
-These names come from tigr-binformat 0.1 and are kept for compatibility. Wire bytes are a lowercase hexadecimal `str`, not a byte list. For real protobuf messages use `tigr-protobuf`.
+These names come from tigr_binformat 0.1 and are kept for compatibility. Wire bytes are a lowercase hexadecimal `str`, not a byte list. For real protobuf messages use `tigr_protobuf`.
 
 | Group | Names |
 |---|---|
@@ -33,4 +33,4 @@ Do not use these helpers on untrusted input.
 
 ## Upgrading from 0.1
 
-No name was removed or changed. The five functions that used to come from `tigr-bytesutil` (`byte_to_hex`, `hex_to_byte_at`, `hex_byte_len`, `str_to_hex`, `hex_to_str`) are defined in this module with the same behavior, so the dependency is gone since 0.2.0.
+No name was removed or changed. The five functions that used to come from `tigr_bytesutil` (`byte_to_hex`, `hex_to_byte_at`, `hex_byte_len`, `str_to_hex`, `hex_to_str`) are defined in this module with the same behavior, so the dependency is gone since 0.2.0.
